@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="휴대폰과 태블릿에서 사용하는 한국어 AI 매크로 작업실">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+  <title>AI 매크로 에이전트</title>
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brand"><span class="brand-icon">✦</span><div><strong>AI 매크로</strong><small>모바일 작업실</small></div></div>
+      <span class="device" id="device">기기 확인 중</span>
+    </header>
+    <section class="hero">
+      <p class="eyebrow">YOUR PERSONAL AUTOMATION</p>
+      <h1>원하는 일을<br><em>말로 알려줘.</em></h1>
+      <p class="sub">작업을 입력하면 지원 가능한 실행 방법을 안내할게.</p>
+    </section>
+    <section class="panel">
+      <label for="goal">무엇을 해줄까?</label>
+      <textarea id="goal" rows="4" placeholder="예: 매일 아침 날씨를 확인하고 메모에 정리해줘."></textarea>
+      <label for="startUrl">시작 웹사이트 주소 <span class="optional">선택</span></label>
+      <input id="startUrl" type="url" inputmode="url" placeholder="https://example.com">
+      <div class="mode-label">실행 방식</div>
+      <div class="modes" role="group" aria-label="실행 방식">
+        <button class="mode active" data-mode="guided" type="button"><b>단계별 실행</b><small>각 단계 확인</small></button>
+        <button class="mode" data-mode="auto" type="button"><b>자율 실행</b><small>가능한 단계 자동</small></button>
+      </div>
+      <button id="save" class="primary" type="button">작업 저장하기 <span>→</span></button>
+      <p class="hint">현재는 모바일 작업 화면과 작업 저장 기능이 준비되어 있어. 실제 앱 조작은 운영체제별 연결 기능을 설치해야 해.</p>
+    </section>
+    <section class="panel status-panel">
+      <div class="section-head"><div><p class="eyebrow">DEVICE SUPPORT</p><h2>이 기기의 실행 기능</h2></div><span class="pulse"></span></div>
+      <div id="capability" class="capability">기기 기능을 확인하고 있어.</div>
+      <div class="notice"><strong>중요한 제한</strong><p id="limit">운영체제의 보안 권한에 따라 다른 앱을 조작할 수 있는 범위가 달라.</p></div>
+    </section>
+    <section class="panel">
+      <div class="section-head"><div><p class="eyebrow">YOUR WORKFLOWS</p><h2>저장한 작업</h2></div><button id="clear" class="text-button" type="button">전체 삭제</button></div>
+      <div id="saved" class="saved"><p class="empty">아직 저장한 작업이 없어.</p></div>
+    </section>
+    <footer>AI 매크로 에이전트 · 한국어 모바일 버전<br><small>실제 자동화는 사용자가 허용한 권한과 공식 API 범위에서만 작동해.</small></footer>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
