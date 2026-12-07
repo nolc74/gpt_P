@@ -1,0 +1,12 @@
+{
+  "name": "AI 매크로 에이전트",
+  "short_name": "AI 매크로",
+  "description": "휴대폰과 태블릿용 한국어 AI 매크로 작업실",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1020",
+  "theme_color": "#111827"
+}
